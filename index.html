@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>You Are Home, Meiza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="balloons">
+  <span>🎈</span><span>🎈</span><span>🎈</span><span>🎈</span><span>🎈</span>
+  <span>🎈</span><span>🎈</span><span>🎈</span>
+</div>
+<canvas id="confetti"></canvas>
+
+<audio id="bgm" src="music.mp3"></audio>
+
+<!-- PASSWORD -->
+<div id="lock" class="page active">
+  <h1>Enter the Password</h1>
+  <p>Hint: the day the world became lucky 🤍</p>
+  <input id="password" type="password">
+  <button onclick="unlock()">Unlock</button>
+</div>
+
+<!-- HOME -->
+<div id="home" class="page">
+  <h1>Happy 17th Birthday, Meiza 🎂</h1>
+  <p>You are home.</p>
+  <div class="menu">
+    <button onclick="openPage('letter')">💌 Letter</button>
+    <button onclick="openPage('photos')">📸 Photos</button>
+    <button onclick="openPage('wishes')">💬 Wishes</button>
+
+  </div>
+</div>
+
+<!-- LETTER -->
+<div id="letter" class="page">
+  <button class="back" onclick="openPage('home')">⬅ Back</button>
+  <div class="envelope" onclick="openLetter()">💌 Tap to open</div>
+  <pre id="typedText"></pre>
+</div>
+
+<!-- PHOTOS -->
+<div id="photos" class="page">
+  <button class="back" onclick="openPage('home')">⬅ Back</button>
+  <h1>My Favorite Views 🤍</h1>
+<div class="photo-grid">
+  <img src="img/1.jpg" onclick="openPhoto(0)">
+  <img src="img/2.jpg" onclick="openPhoto(1)">
+  <img src="img/3.jpg" onclick="openPhoto(2)">
+  <img src="img/4.jpg" onclick="openPhoto(3)">
+  <img src="img/5.jpg" onclick="openPhoto(4)">
+  <img src="img/6.jpg" onclick="openPhoto(5)">
+  <img src="img/7.jpg" onclick="openPhoto(6)">
+  <img src="img/8.jpg" onclick="openPhoto(7)">
+  <img src="img/9.jpg" onclick="openPhoto(8)">
+  <img src="img/10.jpg" onclick="openPhoto(9)">
+  <img src="img/11.jpg" onclick="openPhoto(10)">
+  <img src="img/12.jpg" onclick="openPhoto(11)">
+  <img src="img/13.jpg" onclick="openPhoto(12)">
+  <img src="img/14.jpg" onclick="openPhoto(13)">
+  <img src="img/15.jpg" onclick="openPhoto(14)">
+  <img src="img/16.jpg" onclick="openPhoto(15)">
+  <img src="img/17.jpg" onclick="openPhoto(16)">  
+  </div>
+</div>
+
+<!-- WISHES -->
+<div id="wishes" class="page">
+  <button class="back" onclick="openPage('home')">⬅ Back</button>
+  <h1>Words For You 💗</h1>
+  <div class="wish-box">
+    <div class="wish"><b>Gardapatih</b><br>Sending you heartfelt wishes for a wonderful year ahead and wishing you health, wealth, and happiness on your birthday. May your birthday be the beginning of a year filled with good luck.</div>
+    <div class="wish"><b>JV</b><br>Halo Meiza. Ciee ulang tahun ke 17 ya? I wanna say happiest birthday for you since 17 gonna be such a beautiful year although there will be lot of challenges ahead. Semoga kamu tetap bahagia dan bisa melewati semua kesulitan itu ya. Once again Happy sweet seventeen, Meiza!</div>
+    <div class="wish"><b>Eve</b><br>happy birthday meizaaa, selamat sweet17 i hope this year you full of happiness dan banyak orang baik mengelilingi, serta mulia ya cantik</div>
+    <div class="wish"><b>Junior</b><br>Selamat 17 tahun, Meiza! Semoga hal hal baik selalu dateng ke kamu sampe nanti, ya. Enjoy your birthday!</div>
+    <div class="wish"><b>Ruby</b><br>Oh my god, I can't believe it! You already grew up this fast. Happy birthday and I'm wishing you lot of kindly things on your biggest happily day! Tetap semangat ya! Mungkin nanti akan ada hal yang menurut kamu sulit dijalani. But i know you can trough it cause you are a strong girl ^^ Once again, enjoy ur 17t birtday anak cantikkk</div>
+    <div class="wish"><b>Superman</b><br>Ciee ada yang ulang tahun. Happy sweet seventeen, Meiza. Semoga segala harapan dan kebahagiaan bisa tercapai di tahun ini yaa. Terima kasih sudah bekerja keras sejauh inii, you're doing great. Tetep semangat dan bahagia selalu, ya. Semoga bisa jadi orang yang bermanfaat dan tetap jadi pribadi yang lebih baik. Enjoy your day! </div>
+    <div class="wish"><b>Pouchie Mayoshie :3</b><br>i hope today brings u endless smiles, warm laughter, and moments that make ur heart feel full ^_^. may this new year of ur life be filled with small joys, big dreams, and gentle reminders of how special u truly are! 🧑🏻‍🍳🤍 please never stop being kind, never stop dreaming, and never forget how loved u are. wishin’ u a day as sweet, bright, and beautiful as your smile yaaa cantik <3</div>
+    <div class="wish"><b>Maxwell</b><br>Happy Birthday Meiza. Wishing you all the happiness in the world, Hope you Find what you are looking for , and hope You Yive with No Regrets. I guess everything happens for a Reason and you have to live with that. Live, Love, Laugh and Never Regret</div>
+    <div class="wish"><b>Danu</b><br>selamat bertambah umur ke 17 dan semoga banyak kebahagiaan datang ya disweet seventeen kamu, jangan lupa selalu berbuat baik terhadap sesama, kamu bakal butuhin semua orang. semangat menjalani kehidupan yg akan jauh lebih serius, selamat bertambah umur.</div>
+    <div class="wish"><b>Arga</b><br>Keep chasing dreams</div>
+    <div class="wish"><b>Mila</b><br>You matter so much</div>
+    <div class="wish"><b>Reno</b><br>Happy 17!</div>
+    <div class="wish"><b>Dewi</b><br>Stay kind 🤍</div>
+    <div class="wish"><b>Putra</b><br>So proud of you</div>
+    <div class="wish"><b>Yuna</b><br>Sending love 💗</div>
+    <div class="wish"><b>Ilham</b><br>You are enough</div>
+    <div class="wish"><b>Kay</b><br>Always cheering for you</div>
+  </div>
+</div>
+
+<!-- PHOTO MODAL -->
+<div id="photoModal" class="modal">
+  <span class="close" onclick="closePhoto()">×</span>
+  <img id="modalImg">
+  <div class="nav">
+    <button onclick="prevPhoto()">◀</button>
+    <button onclick="nextPhoto()">▶</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
